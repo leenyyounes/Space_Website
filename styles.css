@@ -1,0 +1,120 @@
+/* إعدادات عامة */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #fff;
+  background: #0b0c2a;
+  min-height: 100vh;
+  text-align: center;
+}
+
+/* خلفية النجوم */
+canvas#starfield {
+  position: fixed;   /* يظل ثابت بالخلفية */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+  background: #0b0c2a;
+}
+
+/* ✅ الحاويات اللي بالنص (للرئيسية والاختيارات) */
+.center-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh; /* وسط الشاشة */
+}
+
+/* العناوين */
+h1 {
+  font-size: 2.5rem;
+  margin: 20px 0;
+}
+p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+/* الأزرار */
+.btn {
+  display: inline-block;
+  padding: 12px 25px;
+  margin: 10px;
+  font-size: 1.2rem;
+  color: #fff;
+  background: #1d3557;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: 0.3s ease;
+  box-shadow: 0 0 10px rgba(255,255,255,0.3);
+}
+
+.btn:hover {
+  background: #457b9d;
+  transform: scale(1.05);
+  box-shadow: 0 0 15px #a8dadc;
+}
+
+.btn:active {
+  transform: scale(0.95);
+  box-shadow: 0 0 8px #f1faee inset;
+}
+
+.btn.back {
+  margin-top: 30px;
+  background: #444;
+}
+
+/* صفحة الاختيارات */
+.choices {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.choices .btn.back {
+  flex-basis: 100%; /* زر العودة تحت */
+  margin-top: 20px;
+}
+
+/* البطاقات (النجوم/المجرات/الكواكب) */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  justify-items: center;
+  margin: 30px auto;
+  max-width: 800px;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 15px;
+  text-align: center;
+  width: 100%;
+  max-width: 300px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+.card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 20px #ffbe0b;
+}
+
+.card:active {
+  transform: scale(0.95) rotate(1deg);
+  box-shadow: 0 0 25px #ff006e inset;
+}
